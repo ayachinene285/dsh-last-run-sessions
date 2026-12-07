@@ -1,6 +1,6 @@
 {
   "name": "dsh-last-run-sessions",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "上次启动：在侧栏加一个「上次启动」页签，列出上一个 DSH 进程里「本次启动」中保留下来的会话。A \"last run\" sidebar tab listing the sessions that survived the previous DSH run.",
   "type": "module",
   "main": "lib/index.js",
